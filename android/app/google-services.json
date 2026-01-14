@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "633688240310",
+    "project_id": "servicex-25357",
+    "storage_bucket": "servicex-25357.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:633688240310:android:86999dbc6c00839ee83617",
+        "android_client_info": {
+          "package_name": "com.devarch.servicex"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZtrHgsS4H-sL8gfJCyn51xZZNjHMdbYU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
